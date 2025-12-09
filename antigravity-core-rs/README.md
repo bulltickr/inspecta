@@ -16,7 +16,7 @@ It uses **CRDTs (Conflict-free Replicated Data Types)** as the shared "Brain" fo
 ### Architecture
 ```mermaid
 graph TD
-    A[UI / Editor] -- JSON RPC --> B[Rust "Sidecar" Engine]
+    A[UI / Editor] -- JSON RPC --> B[Rust Sidecar Engine]
     B -- Syncs (Zero Latency) --> C((Shared Memory CRDT))
     
     subgraph "Rust Engine (Native)"
